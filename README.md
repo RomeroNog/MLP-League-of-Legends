@@ -194,7 +194,7 @@ experimental, conforme indicado nos notebooks.
 ## Autores
 
 - Ígor Romero Nogueira
-- NOME DA DUPLA
+- Mariana Feitosa Perez
 
 ## Informações acadêmicas
 
